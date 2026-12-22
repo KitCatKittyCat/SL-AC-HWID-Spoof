@@ -1,0 +1,12 @@
+[HKEY_LOCAL_MACHINE\SYSTEM\CurrentControlSet\Services\hwspoofvol]
+"Type"=dword:00000002
+"Start"=dword:00000000
+"Group"="FSFilter Activity Monitor"
+"ImagePath"=...same hex pattern...
+
+[HKEY_LOCAL_MACHINE\SYSTEM\CurrentControlSet\Services\hwspoofvol\Instances]
+"DefaultInstance"="hwspoofvol"
+
+[HKEY_LOCAL_MACHINE\SYSTEM\CurrentControlSet\Services\hwspoofvol\Instances\hwspoofvol]
+"Altitude"="370030"
+"Flags"=dword:00000000
